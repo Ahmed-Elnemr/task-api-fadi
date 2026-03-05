@@ -17,6 +17,15 @@ enum TaskStatusEnum: int
         };
     }
 
+    public function displayName(): string
+    {
+        return match($this) {
+            self::Pending    => 'Pending',
+            self::InProgress => 'In Progress',
+            self::Completed  => 'Completed',
+        };
+    }
+
     public static function values(): array
     {
         return array_map(fn($case) => $case->value, self::cases());

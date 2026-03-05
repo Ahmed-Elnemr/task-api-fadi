@@ -17,6 +17,7 @@ class JwtMiddleware
     {
         try {
             JWTAuth::parseToken()->authenticate();
+            auth()->shouldUse('api');
         } catch (TokenExpiredException) {
             return $this->error('Token expired', 401);
         } catch (\Exception) {
