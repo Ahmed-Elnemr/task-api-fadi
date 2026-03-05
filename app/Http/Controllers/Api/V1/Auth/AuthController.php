@@ -47,7 +47,7 @@ class AuthController extends Controller
 
     public function logout(): JsonResponse
     {
-        $this->authService->logout(auth('api')->user());
+        $this->authService->logout($this->authUser());
 
         return $this->success(null, 'Logged out successfully');
     }
