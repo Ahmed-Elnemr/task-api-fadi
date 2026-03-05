@@ -1,0 +1,56 @@
+Senior Backend Developer Technical Task
+Duration: 24 Hours
+Objective
+Build a clean and scalable REST API for a Task Management System.
+You may use any modern backend framework such as Node.js, NestJS, Laravel, Django,
+or similar.
+Requirements
+1. Authentication
+Implement user registration
+Implement user login
+Use JWT for authentication
+            Implement secure password hashing
+Implement a simple refresh token mechanism
+2. Task Management
+Each task must contain:
+id
+title
+description
+status with values pending, in_progress, completed
+created_at
+updated_at
+user_id
+Required Endpoints
+POST auth register
+POST auth login
+POST auth refresh
+GET tasks with pagination
+POST tasks
+PATCH tasks by id
+DELETE tasks by id
+Technical Expectations
+Clean architecture with separation between controller, service and repository layers
+Input validation
+Centralized error handling
+Authentication middleware
+Proper pagination using page and limit
+Database indexing awareness
+Environment based configuration
+Docker setup is preferred but optional
+Evaluation Criteria
+Code structure and organization
+Security best practices
+Scalability awareness
+Separation of concerns
+API consistency
+Handling of edge cases
+Quality of git commits
+Submission Requirements
+GitHub repository
+README file including:
+Setup instructions
+Architecture explanation
+Database schema
+Improvements you would make in production
+Deadline
+24 hours from receiving the task
